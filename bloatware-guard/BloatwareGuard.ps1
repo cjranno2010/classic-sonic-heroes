@@ -62,9 +62,9 @@ $Tasks = @(
 
 # ---- 5. Edge browser folders (WebView2 + EdgeUpdate are kept) ----
 $EdgePaths = @(
-  "${env:ProgramFiles(x86)}\Microsoft\Edge",
+  "${env:ProgramFiles(x86)}\Microsoft\Edge"
   "${env:ProgramFiles(x86)}\Microsoft\EdgeCore",
-  "$env:ProgramFiles\Microsoft\Edge",
+  "$env:ProgramFiles\Microsoft\Edge"
 )
 
 # ---- 6. Policies Tiny11 sets (re-asserted every sweep) ----
