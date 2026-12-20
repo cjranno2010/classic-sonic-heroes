@@ -1,0 +1,20 @@
+# One entry per line. Lines starting with # are ignored.
+# Prefix decides the type:
+#   appx:<name>        Store app package, wildcards allowed (removed for all users + deprovisioned)
+#   capability:<name>  Windows capability, wildcards allowed (e.g. capability:Media.WindowsMediaPlayer*)
+#   feature:<name>     Optional Windows feature (e.g. feature:WorkFolders-Client)
+#
+# Examples (edit to match what you removed in the image):
+appx:Microsoft.BingNews
+appx:Microsoft.BingWeather
+appx:Microsoft.GamingApp
+appx:Microsoft.GetHelp
+appx:Microsoft.Getstarted
+appx:Microsoft.MicrosoftSolitaireCollection
+appx:Microsoft.WindowsFeedbackHub
+appx:Microsoft.XboxGamingOverlay
+appx:Microsoft.YourPhone
+appx:Microsoft.ZuneMusic
+appx:Microsoft.ZuneVideo
+appx:MicrosoftTeams
+appx:Clipchamp.Clipchamp
