@@ -63,4 +63,20 @@ foreach ($e in $entries) {
         Log "ERROR on '$e': $($_.Exception.Message)"
     }
 }
+# --- Re-apply registry policies (feature updates can reset these) ---
+$polFile = Join-Path $here 'policies.csv'
+if (Test-Path $polFile) {
+    foreach ($r in (Import-Csv $polFile)) {
+        try {
+            $cur = (Get-ItemProperty -Path $r.Path -Name $r.Name -ErrorAction SilentlyContinue).($r.Name)
+            if ($null -ne $cur -and "$cur" -eq "$($r.Value)") { continue }
+            Log "Policy reset: [$($r.Group)] $($r.Name) was '$cur', setting $($r.Value)"
+            if (-not $DryRun) {
+                if (-not (Test-Path $r.Path)) { New-Item -Path $r.Path -Force | Out-Null }
+                New-ItemProperty -Path $r.Path -Name $r.Name -PropertyType $r.Type -Value ([int]$r.Value) -Force | Out-Null
+            }
+        } catch { Log "ERROR on policy $($r.Name): $($_.Exception.Message)" }
+    }
+} else { Log "No policies.csv - skipping policy step." }
+
 Log "=== Run finished ==="

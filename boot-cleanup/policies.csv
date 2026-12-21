@@ -1,0 +1,15 @@
+Path,Name,Type,Value,Group
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent,DisableWindowsConsumerFeatures,DWord,1,Ads and sponsored apps
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent,DisableSoftLanding,DWord,1,Ads and sponsored apps
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent,DisableCloudOptimizedContent,DWord,1,Ads and sponsored apps
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\CloudContent,DisableWindowsSpotlightFeatures,DWord,1,Ads and sponsored apps
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsCopilot,TurnOffWindowsCopilot,DWord,1,Copilot and Recall
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsAI,DisableAIDataAnalysis,DWord,1,Copilot and Recall
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsAI,AllowRecallEnablement,DWord,0,Copilot and Recall
+HKLM:\SOFTWARE\Policies\Microsoft\Dsh,AllowNewsAndInterests,DWord,0,Widgets
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\Explorer,DisableSearchBoxSuggestions,DWord,1,Web search
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search,DisableWebSearch,DWord,1,Web search
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search,ConnectedSearchUseWeb,DWord,0,Web search
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search,AllowCloudSearch,DWord,0,Web search
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\Windows Search,EnableDynamicContentInWSB,DWord,0,Web search
+HKLM:\SOFTWARE\Policies\Microsoft\Windows\OneDrive,DisableFileSyncNGSC,DWord,1,OneDrive sync
