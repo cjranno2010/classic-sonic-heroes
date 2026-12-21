@@ -1,20 +1,64 @@
 # One entry per line. Lines starting with # are ignored.
-# Prefix decides the type:
-#   appx:<name>        Store app package, wildcards allowed (removed for all users + deprovisioned)
-#   capability:<name>  Windows capability, wildcards allowed (e.g. capability:Media.WindowsMediaPlayer*)
-#   feature:<name>     Optional Windows feature (e.g. feature:WorkFolders-Client)
+#   appx:<name>        Store app package (wildcards ok; removed for all users + deprovisioned)
+#   capability:<name>  Windows capability (wildcards ok)
+#   feature:<name>     Optional Windows feature
 #
-# Examples (edit to match what you removed in the image):
-appx:Microsoft.BingNews
-appx:Microsoft.BingWeather
-appx:Microsoft.GamingApp
+# Matches the components checked in Tiny11 Builder (Windows 11 Home, build 26300).
+# NOT listed on purpose (left unchecked in the builder): Edge/WebView2, OneDrive,
+# 32-bit support, .NET, IME, printer drivers, Recall feature, Xbox/Game Bar,
+# Solitaire, Phone Link, Media Player & Movies (apps), Clipchamp.
+
+# --- Feedback, tips and help
+appx:Microsoft.WindowsFeedbackHub
 appx:Microsoft.GetHelp
 appx:Microsoft.Getstarted
-appx:Microsoft.MicrosoftSolitaireCollection
-appx:Microsoft.WindowsFeedbackHub
-appx:Microsoft.XboxGamingOverlay
-appx:Microsoft.YourPhone
-appx:Microsoft.ZuneMusic
-appx:Microsoft.ZuneVideo
+
+# --- Dev Home and Power Automate
+appx:Microsoft.Windows.DevHome
+appx:Microsoft.PowerAutomateDesktop
+
+# --- People, To Do, Family and Skype
+appx:Microsoft.People
+appx:Microsoft.Todos
+appx:MicrosoftCorporationII.MicrosoftFamily
+appx:Microsoft.SkypeApp
+
+# --- Maps and Mixed Reality
+appx:Microsoft.WindowsMaps
+appx:Microsoft.MixedReality.Portal
+
+# --- Copilot apps
+appx:Microsoft.Copilot
+
+# --- New Outlook and Mail/Calendar
+appx:Microsoft.OutlookForWindows
+appx:microsoft.windowscommunicationsapps
+
+# --- Teams (personal)
+appx:MSTeams
 appx:MicrosoftTeams
-appx:Clipchamp.Clipchamp
+
+# --- News, weather and Bing apps
+appx:Microsoft.BingNews
+appx:Microsoft.BingWeather
+appx:Microsoft.BingSearch
+
+# --- Microsoft 365 promotions
+appx:Microsoft.MicrosoftOfficeHub
+
+# --- Speech, OCR and handwriting payloads
+capability:Language.Speech*
+capability:Language.TextToSpeech*
+capability:Language.OCR*
+capability:Language.Handwriting*
+
+# --- Retired accessories (WordPad, Steps Recorder, Math Recognizer, legacy Media Player)
+capability:Microsoft.Windows.WordPad*
+capability:App.StepsRecorder*
+capability:MathRecognizer*
+capability:Media.WindowsMediaPlayer*
+
+# --- Optional features: XPS printing, Work Folders, Internet Explorer
+feature:Printing-XPSServices-Features
+feature:WorkFolders-Client
+feature:Internet-Explorer-Optional-amd64
