@@ -12,7 +12,7 @@ if ($Uninstall) {
 $dest = Join-Path $env:ProgramData 'BootCleanup'
 New-Item -ItemType Directory -Path $dest -Force | Out-Null
 Copy-Item (Join-Path $PSScriptRoot 'Remove-ReinstalledComponents.ps1') $dest -Force
-foreach ($f in 'remove-list.txt','policies.csv') {
+foreach ($f in 'remove-list.txt','policies.csv','policies-user.csv') {
     if (-not (Test-Path (Join-Path $dest $f))) { Copy-Item (Join-Path $PSScriptRoot $f) $dest }
 }
 
@@ -25,5 +25,5 @@ $settings  = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimi
 
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger `
     -Principal $principal -Settings $settings -Force | Out-Null
-Write-Host "Installed. Edit lists at: $dest\remove-list.txt and $dest\policies.csv"
+Write-Host "Installed. Edit lists at: $dest\remove-list.txt , $dest\policies.csv and $dest\policies-user.csv"
 Write-Host "Log file: $dest\boot-cleanup.log"

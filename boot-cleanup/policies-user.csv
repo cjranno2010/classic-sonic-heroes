@@ -1,0 +1,22 @@
+SubPath,Name,Type,Value,Group
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,ContentDeliveryAllowed,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,OemPreInstalledAppsEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,PreInstalledAppsEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,PreInstalledAppsEverEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SilentInstalledAppsEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SoftLandingEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SystemPaneSuggestionsEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,RotatingLockScreenOverlayEnabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-310093Enabled,DWord,0,Welcome tips
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-338387Enabled,DWord,0,Ads and sponsored apps
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-338388Enabled,DWord,0,Start suggestions
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-338389Enabled,DWord,0,Tips
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-338393Enabled,DWord,0,Settings suggestions
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-353694Enabled,DWord,0,Settings suggestions
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-353696Enabled,DWord,0,Settings suggestions
+Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager,SubscribedContent-353698Enabled,DWord,0,Timeline suggestions
+Software\Microsoft\Windows\CurrentVersion\UserProfile Engagement,ScoobeSystemSettingEnabled,DWord,0,Welcome tips
+Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced,ShowSyncProviderNotifications,DWord,0,Explorer promotions
+Software\Microsoft\Windows\CurrentVersion\Search,BingSearchEnabled,DWord,0,Web search
+Software\Microsoft\Windows\CurrentVersion\SearchSettings,IsDynamicSearchBoxEnabled,DWord,0,Search highlights
+Software\Policies\Microsoft\Windows\Explorer,DisableSearchBoxSuggestions,DWord,1,Web search
